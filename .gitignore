@@ -1,2 +1,6 @@
 renv/
 *.sh
+__pycache__
+app/static/anims
+err.log
+out.log
