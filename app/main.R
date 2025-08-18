@@ -29,8 +29,8 @@ server <- function(id) {
     mod_primary$server("primary")
 
     output$primary_ui <- renderUI({
-     req(!tutorial_active()) 
-     mod_primary$ui(ns("primary"))
+      req(!tutorial_active()) 
+      mod_primary$ui(ns("primary"))
     })
 
     output$tutorial_ui <- renderUI({
