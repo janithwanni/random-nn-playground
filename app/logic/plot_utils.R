@@ -18,13 +18,13 @@ plot_metrics <- function(metrics) {
     geom_point_interactive(size = 2, hover_nearest = TRUE, position = position_quasirandom(), show.legend = TRUE) +
     theme_minimal() +
     labs(color = "# of neurons") + 
-    scale_color_manual(values = c('#793a86',
-'#a963b2',
-'#dc8ee0',
-
-'#86311e',
-'#b35c41',
-'#e08868'))
+    #TODO: limit it to 0.8 and 1
+    lims(x = c(0.8, 1)) +
+    scale_color_manual(
+      values = c(
+        '#793a86', '#a963b2', '#dc8ee0',
+        '#86311e', '#b35c41', '#e08868')
+    )
   return(plot_obj)
 }
 
