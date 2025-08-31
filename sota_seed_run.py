@@ -102,12 +102,11 @@ def main():
         neuron_values += ([int(n)] * per_val)
     # neuron_values = ([4] * per_val) + ([5] * per_val)
     # neuron_values = ([5] * 50)
-    seeds_to_try = [secrets.randbelow(99999) for i in range(len(neuron_values))]
-    # Generate all possible combinations
+    seeds_to_try = [secrets.randbelow(99999999) for i in range(len(neuron_values))]
     combinations = list(zip(
         neuron_values, seeds_to_try,
-        [train_fname] * nrows,
-        [test_fname] * nrows #,
+        [train_fname] * len(neuron_values),
+        [test_fname] * len(neuron_values) 
         # [data_fname] * len(range(x.shape[0]))
     ))
 

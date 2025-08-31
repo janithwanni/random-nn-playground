@@ -1,5 +1,5 @@
 box::use(
-  shiny[div, p, tags, h4, br]
+  shiny[div, p, tags,h3, h4, br]
 )
 # This is where the content for the steps in the tutorial will go
 
@@ -19,13 +19,13 @@ step_two_text <- div(
   p("Before fitting the model I had to think about the", tags$b("number of layers"), "and the ", tags$b("number of neurons"), "."),
   p("For the number of hidden layers since this is a small dataset I will do", tags$b("one layer"), "and for the number of neurons since there are five bends in the border between the two classes, let's do five neurons and see what the fit is."),
   # p("Split the dataset into training and testing and with a bit of Pytorch magic I finally made the model. Let's take a look at the model fit on the entire space now."),
-  h4("But uh oh something doesn't seem right, the model returns back this: a sort of linear line.")
+  h3("But uh oh something doesn't seem right, the model returns back this: a sort of a linear line.")
 )
 
 step_three_text <- div(
   p("Now am I as the developer wrong or the model wrong?"), 
   p("Clearly something is wrong and the numbers show that the model didn't mess up, it learned its task and the metrics look fine, so the culprit should be the developer"),
-  h4("The manager intervenes...."),
+  h3("The manager intervenes...."),
   p("Before I can think deeply, my manager takes the dataset with a frustrated sigh and manages to fit a model with the same number of neurons as I did but with a better fit, as seen here"),
   tags$i("'I could just make the fit better by adding a few more layers and neurons or running it for a longer period of time'"),
   p("The manager told to me casually.")
