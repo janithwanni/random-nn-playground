@@ -15,6 +15,7 @@ box::use(
     img
   ],
   glue[glue],
+  shiny.semantic[semanticPage, icon],
 )
 box::use(
   app / view / partial_steps
@@ -22,7 +23,7 @@ box::use(
 
 ui <- function(id) {
   ns <- NS(id)
-  tagList(
+  semanticPage(
     # Tutorial overlay
     div(
       class = "tutorial-overlay",
