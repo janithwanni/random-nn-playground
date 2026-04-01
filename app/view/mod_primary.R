@@ -83,9 +83,9 @@ ui <- function(id) {
             class = "ui card custom-height",
             style = "height: 90%",
             partial_cards$card_spread(ns)
-          ),
+          ) #,
           # div(class = "ui card custom-height",partial_cards$card_fit_extremes),
-          div(class = "ui card custom-height", partial_cards$card_animation(ns))
+          # div(class = "ui card custom-height", partial_cards$card_animation(ns))
         )
       ),
 

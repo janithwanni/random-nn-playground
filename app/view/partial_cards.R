@@ -123,30 +123,30 @@ card_spread <- card_factory(
   "card-spread"
 )
 # card_fit_extremes <- card_factory("Extreme fits", "Extreme fits", "Extreme fit help")
-card_animation <- card_factory(
-  \(ns) {
-    div(
-      class = "anim-panel",
-      div(
-        selectizeInput(
-          ns("anim_select_neuron"),
-          label = "Neuron to animate",
-          choices = NULL
-        ),
-        selectizeInput(
-          ns("anim_select_metric"),
-          label = "Metric to follow",
-          choices = NULL
-        )
-      ),
-      actionButton(ns("anim_btn"), label = div(icon("play"), "Show/hide")),
-      uiOutput(ns("anim_ui"))
-    )
-  },
-  "Fit progression",
-  "An animation of the spread of model boundary can be seen here",
-  "card-animation"
-)
+# card_animation <- card_factory(
+#   \(ns) {
+#     div(
+#       class = "anim-panel",
+#       div(
+#         selectizeInput(
+#           ns("anim_select_neuron"),
+#           label = "Neuron to animate",
+#           choices = NULL
+#         ),
+#         selectizeInput(
+#           ns("anim_select_metric"),
+#           label = "Metric to follow",
+#           choices = NULL
+#         )
+#       ),
+#       actionButton(ns("anim_btn"), label = div(icon("play"), "Show/hide")),
+#       uiOutput(ns("anim_ui"))
+#     )
+#   },
+#   "Fit progression",
+#   "An animation of the spread of model boundary can be seen here",
+#   "card-animation"
+# )
 
 card_train_fits <- card_factory(
   \(ns) {

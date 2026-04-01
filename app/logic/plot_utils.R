@@ -18,9 +18,8 @@ box::use(
   ggbeeswarm[position_quasirandom],
   MetBrewer[met.brewer],
   jsonlite[fromJSON],
-  dplyr[filter],
-  stats[setNames],
-  dplyr[mutate, case_when]
+  dplyr[filter, mutate, case_when],
+  stats[setNames]
 )
 set_color_theme <- function(.discrete = TRUE) {
   j <- met.brewer("Java", 3)
